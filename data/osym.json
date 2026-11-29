@@ -1,15 +1,6 @@
 {
-  "guncellendi": "2026-11-28T18:21+03:00",
+  "guncellendi": "2026-11-29T18:22+03:00",
   "sinavlar": [
-    {
-      "kod": "YÖK-YKDS",
-      "ad": "2026-YÖK-YKDS",
-      "link": "https://www.osym.gov.tr/SinavGrubu/Index/56",
-      "basvuru_baslangic": "2026-10-01T15:30:00+03:00",
-      "basvuru_bitis": "2026-10-14T23:59:00+03:00",
-      "gec_basvuru_bitis": "2026-10-22T23:59:00+03:00",
-      "sinav_tarihi": "2026-11-28"
-    },
     {
       "kod": "ALES",
       "ad": "2026-ALES/3",
