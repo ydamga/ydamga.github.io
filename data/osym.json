@@ -1,5 +1,5 @@
 {
-  "guncellendi": "2026-12-02T04:53+03:00",
+  "guncellendi": "2026-12-03T09:49+03:00",
   "sinavlar": [
     {
       "kod": "İCRA",
@@ -54,15 +54,6 @@
       "basvuru_bitis": "2027-01-13T23:59:00+03:00",
       "gec_basvuru_bitis": null,
       "sinav_tarihi": "2027-01-30"
-    },
-    {
-      "kod": "Kaymakamlık",
-      "ad": "2027-Kaymakamlık",
-      "link": "https://www.osym.gov.tr/SinavGrubu/Index/46",
-      "basvuru_baslangic": "2026-12-16T00:00:00+03:00",
-      "basvuru_bitis": "2026-12-21T23:59:00+03:00",
-      "gec_basvuru_bitis": "2026-12-29T23:59:00+03:00",
-      "sinav_tarihi": "2027-01-31"
     },
     {
       "kod": "Kaymakamlık",
@@ -572,7 +563,7 @@
       "kod": "e-YDS",
       "ad": "e-YDS 2027/12 İngilizce",
       "link": "https://www.osym.gov.tr/SinavGrubu/Index/7",
-      "basvuru_baslangic": "2027-12-01T00:00:00+03:00",
+      "basvuru_baslangic": "2027-12-01T14:00:00+03:00",
       "basvuru_bitis": "2027-12-09T23:59:00+03:00",
       "gec_basvuru_bitis": null,
       "sinav_tarihi": "2027-12-18"
