@@ -1,15 +1,6 @@
 {
-  "guncellendi": "2026-12-05T18:27+03:00",
+  "guncellendi": "2026-12-06T18:29+03:00",
   "sinavlar": [
-    {
-      "kod": "İCRA",
-      "ad": "2026-İcra",
-      "link": "https://www.osym.gov.tr/SinavGrubu/Index/24",
-      "basvuru_baslangic": "2026-10-20T10:00:00+03:00",
-      "basvuru_bitis": "2026-10-26T23:59:00+03:00",
-      "gec_basvuru_bitis": "2026-11-05T23:59:00+03:00",
-      "sinav_tarihi": "2026-12-05"
-    },
     {
       "kod": "e-YDS",
       "ad": "e-YDS 2026/12 İngilizce",
